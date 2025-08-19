@@ -1,0 +1,5 @@
+neuronx-cc==2.16.372.0+4a9b2326
+neuronx-distributed==0.10.1
+neuronx-distributed-inference==0.1.1
+torch==2.5.1
+torch-neuronx==2.5.1.2.6.0
